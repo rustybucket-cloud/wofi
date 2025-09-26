@@ -1,0 +1,55 @@
+/* Container */
+window {
+  margin: 0px;
+  border: 2px solid rgba(68, 71, 90, 0.6);
+  background-color: rgba(30, 30, 46, 0.85);
+  border-radius: 10px;
+}
+
+/* Search field */
+#input {
+  margin: 8px;
+  padding: 10px 12px;
+  border: none;
+  color: #cdd6f4;
+  background-color: #11111b;
+  border-radius: 8px;
+}
+
+/* Scroll area */
+#scroll {
+  margin: 8px;
+  padding: 6px;
+}
+
+/* List entries */
+#entry {
+  padding: 8px 10px;
+  margin: 4px 2px;
+  border-radius: 6px;
+  color: #cdd6f4;
+}
+
+#entry:selected,
+#selected {
+  background-color: #313244;
+  color: #89b4fa;
+}
+
+#unselected {
+  background-color: transparent;
+}
+
+/* App icon + text layout */
+#img {
+  margin-right: 8px;
+}
+
+#text {
+  margin: 2px 0;
+}
+
+/* Optional: hide scrollbars in some themes */
+* {
+  outline: none;
+}
